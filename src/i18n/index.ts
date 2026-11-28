@@ -6,7 +6,7 @@ import fr from "../locales/fr.json";
 export type Locale = "en" | "fr" | "ar";
 export const locales: Locale[] = ["en", "fr", "ar"];
 
-// Placeholder: vue-i18n setup. Messages are currently empty.
+// French is the default for the Casablanca shop; English carries the original design copy.
 export const i18n = createI18n({
   legacy: false,
   locale: "fr",

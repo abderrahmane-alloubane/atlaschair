@@ -1,8 +1,9 @@
 <script setup lang="ts">
-// Placeholder: five-star rating row.
-withDefaults(defineProps<{ value?: number }>(), { value: 5 });
+withDefaults(defineProps<{ count?: number }>(), { count: 5 });
 </script>
 
 <template>
-  <span :data-value="value" aria-hidden="true" data-placeholder="stars" />
+  <span class="text-[18px] font-bold leading-6 tracking-[0.08em] text-copper" aria-label="5 out of 5 stars">
+    {{ "★".repeat(count) }}
+  </span>
 </template>

@@ -8,9 +8,10 @@ import Gallery from "./components/sections/Gallery.vue";
 import Reviews from "./components/sections/Reviews.vue";
 import HoursLocation from "./components/sections/HoursLocation.vue";
 import BookingForm from "./components/sections/BookingForm.vue";
+import ZelligeDivider from "./components/ui/ZelligeDivider.vue";
 </script>
 
-<!-- Placeholder: single-page composition, in the same order as the design. -->
+<!-- Single-page composition, in the same order as the Penpot board. -->
 <template>
   <Header />
   <main data-section="main">
@@ -19,6 +20,7 @@ import BookingForm from "./components/sections/BookingForm.vue";
     <Gallery />
     <Reviews />
     <HoursLocation />
+    <ZelligeDivider />
     <BookingForm />
   </main>
   <Footer />
