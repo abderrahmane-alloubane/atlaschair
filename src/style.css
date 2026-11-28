@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+@import "tailwindcss";
+
+/*
+  Placeholder design tokens only. Component styling is intentionally empty.
+  Names match the Atlas Chair style guide / Penpot layers.
+*/
+:root {
+  --ab-cream: #faf6f0;
+  --ab-ink: #1c1917;
+  --ab-copper: #b45309;
+  --ab-green: #14532d;
+  --ab-paper: #ffffff;
+  --ab-line: #e7ded2;
+  --ab-muted: #57534e;
+  --ab-dark-2: #262320;
+  --ab-dark-3: #3a3531;
+  --ab-cream-text: #f5efe6;
+  --ab-sand: #f3ede4;
+
+  --ab-space-1: 8px;
+  --ab-space-2: 16px;
+  --ab-space-3: 24px;
+  --ab-space-4: 32px;
+  --ab-space-6: 48px;
+  --ab-space-8: 64px;
+  --ab-space-12: 96px;
+
+  --ab-radius-sm: 12px;
+  --ab-radius-md: 16px;
+  --ab-content-width: 1200px;
+}
+
+@theme inline {
+  --color-cream: var(--ab-cream);
+  --color-ink: var(--ab-ink);
+  --color-copper: var(--ab-copper);
+  --color-green: var(--ab-green);
+  --color-paper: var(--ab-paper);
+  --color-line: var(--ab-line);
+  --color-muted: var(--ab-muted);
+  --color-dark-2: var(--ab-dark-2);
+  --color-dark-3: var(--ab-dark-3);
+  --color-cream-text: var(--ab-cream-text);
+  --color-sand: var(--ab-sand);
+
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-arabic: "Cairo", sans-serif;
+
+  --radius-card: var(--ab-radius-md);
+}
+
+/* Placeholder: zellige divider, buttons, cards, hover + fade-in utilities. */
